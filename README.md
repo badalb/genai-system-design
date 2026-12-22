@@ -11,7 +11,7 @@ Architecture reference and interview preparation for Principal Engineers and Sof
 | 03 | [Enterprise LLM Gateway](designs/03-enterprise-llm-gateway.md) | Available |
 | 04 | [AI Customer Support Platform](designs/04-ai-customer-support.md) | Available |
 | 05 | [AI Coding Assistant](designs/05-ai-coding-assistant.md) | Available |
-| 06 | Incident RCA Assistant | Planned |
+| 06 | [Enterprise Incident RCA Assistant](designs/06-incident-rca-assistant.md) | Available |
 | 07 | Enterprise Multi-Agent Platform | Planned |
 | 08 | Document Intelligence | Planned |
 | 09 | LLM Serving Platform (high-level architecture) | Planned |
