@@ -9,7 +9,7 @@ Architecture reference and interview preparation for Principal Engineers and Sof
 | 01 | [Enterprise Knowledge Assistant](designs/01-enterprise-knowledge-assistant.md) | Available |
 | 02 | [Conversational AI Platform](designs/02-conversational-ai-platform.md) | Available |
 | 03 | [Enterprise LLM Gateway](designs/03-enterprise-llm-gateway.md) | Available |
-| 04 | AI Customer Support | Planned |
+| 04 | [AI Customer Support Platform](designs/04-ai-customer-support.md) | Available |
 | 05 | AI Coding Assistant | Planned |
 | 06 | Incident RCA Assistant | Planned |
 | 07 | Enterprise Multi-Agent Platform | Planned |
