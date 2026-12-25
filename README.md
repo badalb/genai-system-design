@@ -7,17 +7,15 @@ A practical system design reference for enterprise GenAI architectures, intended
 | # | System design | Status |
 |---|---|---|
 | 01 | [Enterprise Knowledge Assistant](designs/01-enterprise-knowledge-assistant.md) | Available |
-| 02 | ChatGPT-like Conversational Platform | Planned / maintain existing chapter |
-| 03 | Enterprise LLM Gateway | Planned / maintain existing chapter |
-| 04 | AI Customer Support Platform | Planned / maintain existing chapter |
-| 05 | AI Coding Assistant | Planned / maintain existing chapter |
+| 02 | [ChatGPT-like Conversational Platform](designs/02-conversational-ai-platform.md) | Available |
+| 03 | [Enterprise LLM Gateway](designs/03-enterprise-llm-gateway.md) | Available |
+| 04 | [AI Customer Support Platform](designs/04-ai-customer-support.md) | Available |
+| 05 | [AI Coding Assistant](designs/05-ai-coding-assistant.md) | Available |
 | 06 | [Enterprise Incident RCA Assistant](designs/06-incident-rca-assistant.md) | Available |
 | 07 | [Enterprise Multi-Agent Platform](designs/07-enterprise-multi-agent-platform.md) | Available |
 | 08 | [Large-Scale Document Intelligence Platform](designs/08-large-scale-document-intelligence.md) | Available |
-| 09 | LLM Serving Platform | Planned |
+| 09 | [LLM Serving Platform](designs/09-llm-serving-platform.md) | Available |
 | 10 | Enterprise AI Evaluation Platform | Planned |
-
-> Update the status and links for chapters 02–05 to match the files already present in your local repository.
 
 ## How to use this handbook
 
