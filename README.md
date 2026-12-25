@@ -15,7 +15,7 @@ A practical system design reference for enterprise GenAI architectures, intended
 | 07 | [Enterprise Multi-Agent Platform](designs/07-enterprise-multi-agent-platform.md) | Available |
 | 08 | [Large-Scale Document Intelligence Platform](designs/08-large-scale-document-intelligence.md) | Available |
 | 09 | [LLM Serving Platform](designs/09-llm-serving-platform.md) | Available |
-| 10 | Enterprise AI Evaluation Platform | Planned |
+| 10 | [Enterprise AI Evaluation Platform](designs/10-enterprise-ai-evaluation-platform.md) | Available |
 
 ## How to use this handbook
 
