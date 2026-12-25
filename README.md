@@ -1,26 +1,33 @@
 # GenAI System Design Handbook
 
-Architecture reference and interview preparation for Principal Engineers and Software Architects. The focus is enterprise GenAI, distributed systems, scalability, reliability, security and defensible architectural trade-offs—not application implementation.
+A practical system design reference for enterprise GenAI architectures, intended for Principal Engineers, Software Architects and AI Engineers.
 
-## System designs
+## Designs
 
-| # | Design | Status |
+| # | System design | Status |
 |---|---|---|
 | 01 | [Enterprise Knowledge Assistant](designs/01-enterprise-knowledge-assistant.md) | Available |
-| 02 | [Conversational AI Platform](designs/02-conversational-ai-platform.md) | Available |
-| 03 | [Enterprise LLM Gateway](designs/03-enterprise-llm-gateway.md) | Available |
-| 04 | [AI Customer Support Platform](designs/04-ai-customer-support.md) | Available |
-| 05 | [AI Coding Assistant](designs/05-ai-coding-assistant.md) | Available |
+| 02 | ChatGPT-like Conversational Platform | Planned / maintain existing chapter |
+| 03 | Enterprise LLM Gateway | Planned / maintain existing chapter |
+| 04 | AI Customer Support Platform | Planned / maintain existing chapter |
+| 05 | AI Coding Assistant | Planned / maintain existing chapter |
 | 06 | [Enterprise Incident RCA Assistant](designs/06-incident-rca-assistant.md) | Available |
 | 07 | [Enterprise Multi-Agent Platform](designs/07-enterprise-multi-agent-platform.md) | Available |
-| 08 | Document Intelligence | Planned |
-| 09 | LLM Serving Platform (high-level architecture) | Planned |
-| 10 | AI Evaluation Platform | Planned |
+| 08 | [Large-Scale Document Intelligence Platform](designs/08-large-scale-document-intelligence.md) | Available |
+| 09 | LLM Serving Platform | Planned |
+| 10 | Enterprise AI Evaluation Platform | Planned |
+
+> Update the status and links for chapters 02–05 to match the files already present in your local repository.
 
 ## How to use this handbook
 
-Each design covers requirements, capacity estimates, architecture, request and data flows, technology choices, scaling, security, failure handling, evaluation, trade-offs and interview questions. Start with the requirements and draw the architecture independently before reviewing the deep dives.
+Each design covers requirements, capacity estimation, architecture, data flows, component choices, scalability, consistency, security, reliability, evaluation, trade-offs and interview questions. Capacity figures and performance targets are illustrative unless explicitly identified as measured results.
 
-Use the [system design template](templates/system-design-template.md) to add new chapters. Mermaid diagrams render directly on GitHub.
+## Suggested study sequence
 
-All workloads, performance targets and capacity estimates are illustrative design assumptions, not measured benchmarks. Technology selections require workload-specific validation. This is an architecture handbook, not a production implementation.
+1. Understand the business problem and requirements.
+2. Challenge the capacity assumptions.
+3. Explain the architecture and data flows.
+4. Identify bottlenecks and failure domains.
+5. Defend security, consistency and technology choices.
+6. Practice the interview questions without reading the answers.
